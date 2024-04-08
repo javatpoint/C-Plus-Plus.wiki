@@ -6,7 +6,7 @@ In this blog post, we'll delve into the essential aspects of [C++ function namin
 
 ## Why Naming Conventions Matter
 
-Before diving into C++ function naming conventions, let's understand why they are important. Consistent naming conventions offer several benefits:
+Before diving into **C++ function naming conventions**, let's understand why they are important. Consistent naming conventions offer several benefits:
 
 **Readability:** Well-named functions make code easier to read and understand, both for the original author and for other developers who may work on the codebase in the future.
 
@@ -39,7 +39,7 @@ Now, let's delve into the specific guidelines for naming functions in C++:
 
 ## Examples of Good Function Names
 
-Let's take a look at some examples of well-named functions following the C++ naming convention:
+Let's take a look at some examples of well-named functions following the **C++ naming convention**:
 
 **openFile():** Indicates the action of opening a file.
 **calculateArea():** Describes the purpose of the function to calculate the area.
@@ -47,6 +47,7 @@ Let's take a look at some examples of well-named functions following the C++ nam
 
 **Conclusion**
 
-In conclusion, adhering to a consistent naming convention for functions in C++ is essential for writing clean, maintainable, and easily understandable code. By following the guidelines outlined above, developers can ensure that their code is more readable, maintainable, and conducive to collaboration. Consistent and descriptive function names contribute to better code quality, making it easier to understand, modify, and extend projects in the long run.
+In conclusion, adhering to a consistent **naming convention for functions in C++** is essential for writing clean, maintainable, and easily understandable code. By following the guidelines outlined above, developers can ensure that their code is more readable, maintainable, and conducive to collaboration. 
+Consistent and descriptive function names contribute to better code quality, making it easier to understand, modify, and extend projects in the long run.
 
 Remember, while naming conventions provide guidelines, adapt them to the specific requirements and conventions of your project or team. Strive for clarity, consistency, and meaningfulness in your function names to write high-quality C++ code.
