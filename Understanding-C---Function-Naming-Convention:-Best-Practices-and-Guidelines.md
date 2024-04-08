@@ -2,7 +2,7 @@
 
 In the world of programming, adherence to naming conventions is crucial for writing clean, maintainable, and easily understandable code. C++, being a powerful and widely used programming language, follows specific guidelines for naming functions to ensure consistency across projects and facilitate collaboration among developers. 
 
-In this blog post, we'll delve into the essential aspects of [C++ function naming conventions] (https://www.tutorialandexample.com/naming-convention-in-cpp), exploring best practices and guidelines to help you write efficient and readable code.
+In this blog post, we'll delve into the essential aspects of [C++ function naming conventions](https://www.tutorialandexample.com/naming-convention-in-cpp), exploring best practices and guidelines to help you write efficient and readable code.
 
 ## Why Naming Conventions Matter
 
