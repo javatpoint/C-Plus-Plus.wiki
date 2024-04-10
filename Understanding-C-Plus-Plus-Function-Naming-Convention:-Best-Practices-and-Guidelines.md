@@ -2,6 +2,13 @@
 
 In the world of programming, adherence to naming conventions is crucial for writing clean, maintainable, and easily understandable code. C++, being a powerful and widely used programming language, follows specific guidelines for naming functions to ensure consistency across projects and facilitate collaboration among developers. 
 
+## Table of Content
+* [Why Naming Conventions Matter](https://github.com/javatpoint/C-Plus-Plus/wiki/Understanding-C-Plus-Plus-Function-Naming-Convention%3A-Best-Practices-and-Guidelines#why-naming-conventions-matter)
+* [C++ Function Naming Convention Guidelines](https://github.com/javatpoint/C-Plus-Plus/wiki/Understanding-C-Plus-Plus-Function-Naming-Convention%3A-Best-Practices-and-Guidelines#c-function-naming-convention-guidelines)
+* [void calculateTotalRevenue();](https://github.com/javatpoint/C-Plus-Plus/wiki/Understanding-C-Plus-Plus-Function-Naming-Convention%3A-Best-Practices-and-Guidelines#void-calculatetotalrevenue)
+* [void calculateArea(double length, double width);](https://github.com/javatpoint/C-Plus-Plus/wiki/Understanding-C-Plus-Plus-Function-Naming-Convention%3A-Best-Practices-and-Guidelines#void-calculateareadouble-length-double-width)
+* [Examples of Good Function Names](https://github.com/javatpoint/C-Plus-Plus/wiki/Understanding-C-Plus-Plus-Function-Naming-Convention%3A-Best-Practices-and-Guidelines#examples-of-good-function-names)
+
 In this blog post, we'll delve into the essential aspects of [C++ function naming conventions](https://www.tutorialandexample.com/naming-convention-in-cpp), exploring best practices and guidelines to help you write efficient and readable code.
 
 ## Why Naming Conventions Matter
